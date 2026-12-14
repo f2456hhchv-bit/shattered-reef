@@ -1,6 +1,6 @@
 # Playtest reports
 
-Generated 2026-12-07 13:18 UTC from commit ab25368. A scripted new player plays 60 minutes of game time per seed: it follows the quest tracker, fights, eats, gathers, cooks and banks like a person would. How to read these: docs/AI_TESTING.md.
+Generated 2026-12-14 19:08 UTC from commit ded8973. A scripted new player plays 60 minutes of game time per seed: it follows the quest tracker, fights, eats, gathers, cooks and banks like a person would. How to read these: docs/AI_TESTING.md.
 
 ## Seed 11
 ```
